@@ -1,0 +1,1 @@
+(function(){var h=document.documentElement,t;try{t=localStorage.getItem("alvTheme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";h.setAttribute("data-theme",t);h.setAttribute("data-bs-theme",t);window.ALV_ROOT=h.getAttribute("data-root")||""})();
