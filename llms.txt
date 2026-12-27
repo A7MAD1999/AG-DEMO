@@ -1,0 +1,169 @@
+# Alvard Group
+
+> Engineering consulting, industrial systems, software, corporate services, outsourcing in Egypt, future energy and home climate. Offices: Cairo, Alexandria, Riyadh. Languages: English, Arabic (https://alvardgroup.com/ar/).
+
+## Services
+
+- [Architectural Design](https://alvardgroup.com/engineering/architecture.html): Concept-to-construction architecture for compounds, high-rises, hotels, hospitals, universities and schools.
+- [Structural Design (Steel & Concrete)](https://alvardgroup.com/engineering/structural-design.html): Safe, economical reinforced-concrete and steel structures, from villas to industrial halls and towers.
+- [HVAC Design](https://alvardgroup.com/engineering/hvac-design.html): Energy-efficient air-conditioning, ventilation and smoke-control systems for every building type.
+- [Plumbing & Drainage Design](https://alvardgroup.com/engineering/plumbing-design.html): Domestic water, drainage, under-slab networks and pump stations designed to code and built to last.
+- [Firefighting & Fire Alarm Design](https://alvardgroup.com/engineering/firefighting-design.html): Life-safety systems approved by civil defence: sprinklers, hydrants, gas suppression and alarm.
+- [Electrical Power Design](https://alvardgroup.com/engineering/electrical-design.html): Power distribution, lighting, earthing and backup systems for buildings and facilities.
+- [Light Current & ELV Systems](https://alvardgroup.com/engineering/light-current.html): Data networks, CCTV, access control, BMS and smart-building systems integrated from day one.
+- [High & Medium Voltage Design](https://alvardgroup.com/engineering/high-voltage.html): Substations, overhead lines and underground cable networks for utilities and industry.
+- [Roads & Bridges](https://alvardgroup.com/engineering/roads-bridges.html): Highway, urban road and bridge design with traffic, drainage and pavement engineering.
+- [Piping, Tubing & Pipelines](https://alvardgroup.com/engineering/piping-pipelines.html): Process piping and long-distance pipelines for water, oil, gas and industrial fluids.
+- [Water & Wastewater Treatment](https://alvardgroup.com/engineering/water-wastewater.html): Fresh-water, wastewater, lift-station and sludge solutions for municipal and industrial clients.
+- [Desalination & Reverse Osmosis](https://alvardgroup.com/engineering/desalination.html): High-efficiency seawater and brackish RO plants with low energy and minimal environmental impact.
+- [Oil & Gas Systems](https://alvardgroup.com/engineering/oil-gas.html): Refineries, processing plants, storage terminals and gas networks engineered to international codes.
+- [Industrial Process Engineering](https://alvardgroup.com/engineering/industrial-process.html): Process design for factories and plants: PFDs, P&IDs, equipment sizing and utilities.
+- [Production Line Design](https://alvardgroup.com/engineering/production-line-design.html): Lean, automated production lines designed for throughput, quality and minimum downtime.
+- [Product Design](https://alvardgroup.com/engineering/product-design.html): New products and redesigns, from industrial design and 3D CAD to manufacturing-ready drawings.
+- [Injection Molds, Dies & Sheet Metal](https://alvardgroup.com/engineering/tooling-molds.html): Plastic injection molds, steel molds, stamping dies and sheet-metal systems designed for production.
+- [Urban Planning](https://alvardgroup.com/engineering/urban-planning.html): Strategic and detailed plans for new cities, districts and industrial zones in Egypt and KSA.
+- [Landscape & Irrigation](https://alvardgroup.com/engineering/landscape-irrigation.html): Streetscapes, parks and neighbourhood landscapes with water-smart irrigation systems.
+- [Interior, Retail & Exhibition Design](https://alvardgroup.com/engineering/interior-retail.html): Interiors, retail stores and trade-show booths that combine function, style and brand impact.
+- [BIM & 3D Modelling](https://alvardgroup.com/engineering/bim-3d.html): Coordinated BIM models (LOD 300–500), clash detection, 4D/5D planning and digital handover.
+- [Project Management](https://alvardgroup.com/engineering/project-management.html): Full project management from design to handover: cost, time, quality, contracts and risk.
+- [Site Supervision](https://alvardgroup.com/engineering/site-supervision.html): Qualified engineers from Egypt and the Gulf monitoring quality, safety and progress on site.
+- [Technical Support](https://alvardgroup.com/engineering/technical-support.html): On-call engineering support for developers and contractors during design and construction.
+- [Design Review & Value Engineering](https://alvardgroup.com/engineering/value-engineering.html): Independent design review that cuts cost without cutting quality.
+- [Feasibility Studies](https://alvardgroup.com/engineering/feasibility-studies.html): Technical and economic feasibility for real estate, industrial, water and energy projects.
+- [Reverse Engineering](https://alvardgroup.com/engineering/reverse-engineering.html): 3D scanning and re-engineering of parts, machines and systems for local manufacture.
+- [CFD Analysis (ANSYS Fluent · CFX)](https://alvardgroup.com/simulation/cfd-analysis.html): Computational fluid dynamics for internal and external flow, from a single valve to a whole plant, steady or transient.
+- [External Aerodynamics & Wind Engineering](https://alvardgroup.com/simulation/external-aerodynamics.html): Wind loads, pedestrian comfort and aerodynamic performance for buildings, structures and vehicles.
+- [HVAC, Ventilation & Cleanroom CFD](https://alvardgroup.com/simulation/hvac-cfd.html): Airflow and thermal-comfort simulation that proves a ventilation design works before it is built.
+- [Fire & Smoke Simulation](https://alvardgroup.com/simulation/fire-smoke-simulation.html): Smoke movement, temperature and visibility modelling to support life-safety and smoke-control design.
+- [Heat Transfer & Thermal Management](https://alvardgroup.com/simulation/thermal-management.html): Conjugate heat transfer for electronics, enclosures, heat exchangers, furnaces and process equipment.
+- [Multiphase Flow, Combustion & Reacting Flow](https://alvardgroup.com/simulation/multiphase-combustion.html): Gas–liquid–solid flows, sprays, cavitation, burners and reacting systems.
+- [Pumps, Fans & Turbomachinery CFD](https://alvardgroup.com/simulation/turbomachinery-cfd.html): Performance prediction and design improvement of pumps, fans, compressors and turbines.
+- [Pipe Networks, Surge & Water Hammer](https://alvardgroup.com/simulation/hydraulic-transients.html): System-level hydraulic and transient analysis for water, wastewater, oil and process pipelines.
+- [Structural FEA (ANSYS Mechanical)](https://alvardgroup.com/simulation/structural-fea.html): Linear and nonlinear finite-element analysis of parts, machines and structures.
+- [Fatigue, Durability & Fracture](https://alvardgroup.com/simulation/fatigue-durability.html): Life prediction under repeated loading, from first crack to remaining-life assessment.
+- [Modal, Vibration & Dynamic Response](https://alvardgroup.com/simulation/vibration-dynamics.html): Natural frequencies, resonance avoidance and dynamic response of machines and structures.
+- [Explicit Dynamics, Impact & Drop Test (LS-DYNA · Autodyn)](https://alvardgroup.com/simulation/explicit-impact.html): Short-duration, highly nonlinear events: impact, drop, crush and penetration.
+- [Pressure Equipment & Piping Stress Analysis](https://alvardgroup.com/simulation/pressure-equipment-fea.html): FEA and code-based stress checks for vessels, heat exchangers, nozzles and piping systems.
+- [Composites, Materials & Weld Analysis](https://alvardgroup.com/simulation/composites-materials.html): Layered composites, material characterisation and joint behaviour in simulation.
+- [Topology, Shape & Design Optimisation](https://alvardgroup.com/simulation/topology-optimisation.html): Lighter, stiffer and cheaper designs found by algorithm, then verified.
+- [Seismic, Geotechnical & Civil FEA](https://alvardgroup.com/simulation/seismic-geotechnical.html): Soil–structure interaction, seismic response and advanced civil structural analysis.
+- [Fluid–Structure & Coupled Multiphysics](https://alvardgroup.com/simulation/multiphysics-fsi.html): Two-way coupled simulations where flow, heat and structure influence each other.
+- [Electromagnetic Simulation (Maxwell · HFSS)](https://alvardgroup.com/simulation/electromagnetic-simulation.html): Low- and high-frequency electromagnetics for machines, power equipment, antennas and EMC.
+- [Electro-Thermal & Power-Electronics Simulation](https://alvardgroup.com/simulation/electro-thermal.html): Joule heating, power-electronics cooling and thermal reliability.
+- [Acoustics & Noise Simulation](https://alvardgroup.com/simulation/acoustics-noise.html): Predict, reduce and design noise and vibration performance.
+- [Multibody Dynamics & Kinematics](https://alvardgroup.com/simulation/multibody-dynamics.html): Motion, loads and kinematics of mechanisms, vehicles and machines.
+- [System-Level & Control Simulation](https://alvardgroup.com/simulation/system-simulation.html): Model-based design of control, hydraulic, electrical and multi-domain systems.
+- [Discrete Element Modelling (DEM) for Bulk Materials](https://alvardgroup.com/simulation/dem-bulk-materials.html): Particle-scale simulation of mining, handling and processing equipment.
+- [Process Simulation (Aspen · HYSYS-class)](https://alvardgroup.com/simulation/process-simulation.html): Steady-state and dynamic process models for plant design, debottlenecking and energy integration.
+- [Building & Energy-System Simulation](https://alvardgroup.com/simulation/building-energy-simulation.html): Whole-building and plant energy models that compare design options with evidence.
+- [Geometry Clean-up & Meshing](https://alvardgroup.com/simulation/geometry-meshing.html): Simulation-ready geometry and high-quality meshes, the step that decides result quality.
+- [HPC, Cloud Solving & Automation](https://alvardgroup.com/simulation/hpc-automation.html): Large models solved faster and workflows automated, from scripting to batch studies.
+- [Verification, Validation & Test Correlation](https://alvardgroup.com/simulation/validation-correlation.html): Making simulation results trustworthy: checks, benchmarks and correlation with measurements.
+- [Fully Integrated Production Plants](https://alvardgroup.com/industrial/integrated-plants.html): Turnkey plants: steel, sugar, rice, gold processing, fertiliser and fuel plants.
+- [Fuel Cracking & Carbon-Chain Processing](https://alvardgroup.com/industrial/fuel-cracking.html): Cracking, reforming and synthesis units that break and rebuild carbon chains into higher-value fuels.
+- [Industrial Furnaces](https://alvardgroup.com/industrial/furnaces.html): Gas, coal, induction and electric-arc furnaces for melting, heat treatment and processing.
+- [Waste Management & Recycling](https://alvardgroup.com/industrial/waste-recycling.html): Every route for waste: full recycling, incineration, plasma gasification and engineered landfill.
+- [Carbon Capture (CCUS)](https://alvardgroup.com/industrial/carbon-capture.html): Post-, pre- and oxy-combustion capture, utilisation and storage for emitters of every size.
+- [Cranes & Lifting Systems](https://alvardgroup.com/industrial/cranes.html): Tower, gantry, overhead, port and mobile cranes engineered and supplied for your loads.
+- [Heavy Industrial Equipment & Machine Tools](https://alvardgroup.com/industrial/machine-tools.html): Lathes, milling machines, CNC centres and heavy workshop equipment for production.
+- [Heavy Machinery & Trucks](https://alvardgroup.com/industrial/heavy-machinery.html): Excavators, loaders, dump trucks and fleets specified, supplied and maintained.
+- [Special & Custom Equipment](https://alvardgroup.com/industrial/special-equipment.html): Custom builds: V-shaped excavator buckets, motor homes and heavy sleeper-truck homes.
+- [Armored Vehicles](https://alvardgroup.com/industrial/armored-vehicles.html): Ballistic protection for SUVs, sedans and cash-in-transit vehicles, specified to each client's threat level.
+- [Water Infrastructure](https://alvardgroup.com/industrial/water-infrastructure.html): All water stations and plants: intake, treatment, pumping, storage and networks.
+- [Electrical Infrastructure](https://alvardgroup.com/industrial/electrical-infrastructure.html): High and medium voltage lattice towers, suspended lines and underground cables.
+- [Conventional Power Plants](https://alvardgroup.com/industrial/conventional-power.html): Steam, gas-turbine, combined-cycle and diesel plants, fuelled by gas, coal, oil or hydrogen, at any capacity.
+- [Marine Systems](https://alvardgroup.com/industrial/marine.html): Marine engineering for all applications: rescue, offshore, ports and marine mining.
+- [Mining & Quarrying](https://alvardgroup.com/industrial/mining.html): Mining of raw materials, marble, granite and iron ore, from mine planning to processing.
+- [Hospitals & Healthcare Facilities](https://alvardgroup.com/industrial/healthcare-facilities.html): Hospitals and clinics planned, engineered and equipped to international healthcare standards.
+- [Freezing Tunnels (IQF & Blast)](https://alvardgroup.com/industrial/freezing-tunnels.html): Blast and individually-quick-frozen tunnels for meat, poultry, seafood, vegetables and fruit, sized to your throughput and product.
+- [Cold Stores & Cold Rooms](https://alvardgroup.com/industrial/cold-stores.html): Chilled and frozen stores from small cold rooms to large warehouses: insulated envelope, refrigeration, floors, doors and controls.
+- [Small Freezers & Commercial Refrigeration](https://alvardgroup.com/industrial/commercial-refrigeration.html): Display and storage freezers, walk-ins and refrigerated counters for shops, restaurants, hotels and small producers.
+- [Fruit & Food Dryers](https://alvardgroup.com/industrial/fruit-dryers.html): Solar, hot-air and heat-pump dryers for fruit, vegetables, herbs and dates, with controlled temperature, airflow and hygiene.
+- [Oxygen Generators & Liquid Oxygen Storage](https://alvardgroup.com/industrial/oxygen-generation.html): On-site PSA and VPSA oxygen plants, liquid-oxygen tanks and distribution for hospitals and industry, with safety systems.
+- [Hospital Oxygen Generator Plants](https://alvardgroup.com/industrial/hospital-oxygen.html): Medical oxygen plants for hospitals and clinics: PSA generators, backup supply, pipeline distribution, alarms and commissioning, designed to medical-gas practice.
+- [Gas Turbines & Turbine Engines](https://alvardgroup.com/industrial/gas-turbines.html): Selection, integration and performance review of industrial gas turbines and micro-turbines for power, combined heat and power and mechanical drive.
+- [R&D of Consumer Products](https://alvardgroup.com/rnd/consumer-products.html): From idea to shelf: consumer products researched, engineered and made manufacturable.
+- [R&D of Production Lines](https://alvardgroup.com/rnd/production-lines.html): New production processes and line concepts that raise output and lower unit cost.
+- [R&D of Industrial Machinery](https://alvardgroup.com/rnd/industrial-machinery.html): Custom machines and automation cells designed, simulated, built and tested.
+- [R&D of Heavy Machinery](https://alvardgroup.com/rnd/heavy-machinery.html): Attachments, structures and drivetrains for construction, mining and handling equipment.
+- [R&D of Power Systems](https://alvardgroup.com/rnd/power-systems.html): Turbines, power electronics, storage and hydrogen systems researched for the next generation.
+- [R&D of Marine Systems](https://alvardgroup.com/rnd/marine-systems.html): Hulls, propulsion and marine equipment developed for rescue, offshore and mining duty.
+- [R&D of Mining Machinery & Systems](https://alvardgroup.com/rnd/mining-systems.html): Extraction, crushing and haulage systems engineered for productivity and safety.
+- [R&D of Refining Systems](https://alvardgroup.com/rnd/refining-systems.html): Process intensification for refining, chemicals and minerals.
+- [Rapid Prototyping & Testing](https://alvardgroup.com/rnd/rapid-prototyping.html): 3D printing, CNC prototypes and test rigs that turn concepts into proof in days.
+- [AI & Machine Learning](https://alvardgroup.com/software/ai-machine-learning.html): Practical AI: predictive maintenance, computer vision, forecasting and AI assistants.
+- [Embedded Systems & IoT](https://alvardgroup.com/software/embedded-systems.html): Firmware, electronics and connected devices from PCB to cloud.
+- [SCADA, PLC & Industrial Automation](https://alvardgroup.com/software/scada-iiot.html): Control systems for plants, stations and production lines with real-time monitoring.
+- [Digital Twins](https://alvardgroup.com/software/digital-twins.html): Live virtual replicas of buildings, plants and networks for monitoring and what-if planning.
+- [Engineering Software & CAD/BIM Automation](https://alvardgroup.com/software/engineering-software.html): Custom tools, plugins and calculators that make engineering teams faster and error-free.
+- [ERP & Enterprise Systems](https://alvardgroup.com/software/enterprise-erp.html): ERP, CRM and workflow systems that put your company on rails.
+- [Web & Mobile Applications](https://alvardgroup.com/software/web-mobile.html): Fast, secure web platforms and native-quality mobile apps.
+- [Cloud, DevOps & Cybersecurity](https://alvardgroup.com/software/cloud-devops.html): Scalable cloud infrastructure, CI/CD pipelines and security hardening.
+- [Custom Software Development](https://alvardgroup.com/software/custom-software.html): Bespoke software built by dedicated Alvard teams, on time and on budget.
+- [Local AI Servers for Your Company](https://alvardgroup.com/software/local-ai-servers.html): A private AI server inside your company: your documents and data stay with you. Hardware sizing, deployment, access control and training.
+- [Custom Local AI Deployment](https://alvardgroup.com/software/custom-local-ai.html): AI built around how your company works and deployed on your own infrastructure: assistants over your documents, workflow agents, vision and speech, connected to your systems.
+- [Management Consulting](https://alvardgroup.com/corporate/management-consulting.html): Strategy, organisation and operations consulting across all corporate sub-disciplines.
+- [Cost Reduction Consulting](https://alvardgroup.com/corporate/cost-cutting.html): Cut costs and keep the same quality: procurement, energy, process and overhead savings.
+- [Business Systems, SOPs & ISO](https://alvardgroup.com/corporate/business-systems.html): We build systems so you don't have to: policies, SOPs, management systems and digital workflows.
+- [Legal Advisory](https://alvardgroup.com/corporate/legal.html): Company law, contracts, construction claims and regulatory compliance.
+- [Accounting, Audit & Tax](https://alvardgroup.com/corporate/accounting-tax.html): Bookkeeping, financial statements, tax filing and audit support.
+- [Valuation & Appraisal](https://alvardgroup.com/corporate/valuation.html): Independent valuation of real estate, plants, equipment and businesses.
+- [Market Entry to Egypt](https://alvardgroup.com/corporate/market-entry-egypt.html): Your guide and local partner for entering Egypt: setup, licences, partners and people.
+- [Facility Management](https://alvardgroup.com/corporate/facility-management.html): Integrated FM: maintenance, cleaning, catering and security under one contract.
+- [Training & Capability Building](https://alvardgroup.com/corporate/training.html): Technical and management training for engineers, technicians and leaders.
+- [Real Estate Development](https://alvardgroup.com/corporate/real-estate-development.html): Development management from land to handover for residential, commercial and mixed use.
+- [Sustainability & ESG](https://alvardgroup.com/corporate/sustainability.html): Green building, carbon footprint and ESG strategies that reduce cost and risk.
+- [Plumbing & Drainage: Design & Build](https://alvardgroup.com/design-build/plumbing-contracting.html): From design to commissioning: water supply, drainage, hot water and pumping for major developments across Egypt.
+- [HVAC: Design & Build](https://alvardgroup.com/design-build/hvac-build.html): Designed by our engineers and installed under one contract: chilled water, VRF, ducted and ventilation systems.
+- [Fire-fighting & Fire Alarm: Design & Build](https://alvardgroup.com/design-build/firefighting-build.html): Sprinkler, hydrant, pump-room and alarm systems designed, installed, tested and handed over.
+- [Electrical & Low-Current: Design & Build](https://alvardgroup.com/design-build/electrical-build.html): Power distribution, lighting, earthing and ELV systems delivered as one package.
+- [Integrated MEP: Design & Build](https://alvardgroup.com/design-build/electromechanical.html): HVAC, plumbing, fire-fighting, electrical and low-current by one coordinated team and one contract.
+- [Water & Wastewater Plants EPC](https://alvardgroup.com/design-build/water-plants-epc.html): Turnkey EPC delivery of water, wastewater, RO and pump stations from design to handover.
+- [Infrastructure & Utilities: Design & Build](https://alvardgroup.com/design-build/infrastructure-build.html): Roads, utilities networks and site infrastructure designed and built under one accountable contract.
+- [Industrial Plants: Turnkey EPC](https://alvardgroup.com/design-build/industrial-epc.html): Plants and production lines engineered, procured, built and commissioned as one package.
+- [Landscape & Irrigation: Design & Build](https://alvardgroup.com/design-build/landscape-build.html): Hardscape, softscape and smart irrigation, designed and executed.
+- [Turnkey Building Delivery](https://alvardgroup.com/design-build/turnkey-buildings.html): Design management, procurement and construction coordinated as a single contract.
+- [Interior Fit-out: Design & Build](https://alvardgroup.com/design-build/interior-fitout.html): Offices, retail and hospitality interiors designed and fitted out by one team.
+- [Home Climate: Central AC & Insulation](https://alvardgroup.com/design-build/home-climate.html): Cool the whole home, pay less. Hidden central air-conditioning, water heating and insulation for your house.
+- [Data Centres: Design & Build](https://alvardgroup.com/design-build/data-centres.html): Server rooms to full data centres: power, cooling, fire protection, structured cabling and security, designed and built to a tier target.
+- [Hotels & Hospitality: Design & Build](https://alvardgroup.com/design-build/hotels-hospitality.html): Hotels, resorts and serviced apartments: guest-room MEP, kitchens, laundries, pools, back-of-house and fit-out in one delivery.
+- [Swimming Pools: Design & Build](https://alvardgroup.com/design-build/swimming-pools.html): Private, hotel and public pools: structure, filtration, heating, water treatment, safety and finishes.
+- [Water Tanks & Storage](https://alvardgroup.com/design-build/water-tanks-storage.html): Ground, elevated and underground tanks for drinking, fire and process water, with pumps, treatment and level control.
+- [Perimeter Security: Fences & Barriers](https://alvardgroup.com/security/perimeter-security.html): Layered perimeters that delay, detect and deter: anti-climb fencing, non-lethal pulsed security fences, walls, bollards and gates, designed to the site's risk.
+- [Intrusion Detection & Boundary Sensors](https://alvardgroup.com/security/intrusion-detection.html): Motion, boundary and fence-mounted sensors with zoning and low false-alarm design, feeding one alarm panel and the control room.
+- [CCTV, Infrared & Thermal Cameras](https://alvardgroup.com/security/cctv-surveillance.html): Camera systems designed for what they must see: day and night, long range, number-plate and face coverage, with storage and analytics.
+- [Alarms, Sirens & Warning Lights](https://alvardgroup.com/security/alarms-sirens.html): Audible and visual alarms triggered automatically by sensors or manually, with zones, escalation and clear local warnings.
+- [Patrol & Inspection Drones](https://alvardgroup.com/security/security-drones.html): Unarmed drones for site patrol, perimeter checks and inspection, with docking, flight rules and permits handled.
+- [Access Control & Visitor Management](https://alvardgroup.com/security/access-control.html): Who may enter, where and when: cards, biometrics, turnstiles, gates and visitor management, with audit logs and fail-safe rules.
+- [Security Doors, Hinges & Locks](https://alvardgroup.com/security/security-doors.html): Steel security doors with protected hinges, multi-point locks and tamper-resistant fixings, certified to a rated resistance class.
+- [Window, Privacy & Security Shutters](https://alvardgroup.com/security/security-shutters.html): Roller, sliding and folding shutters for security and privacy, manual or motorised, with locking and fire-escape provision.
+- [Anti-Pry & Anti-Tamper Protection](https://alvardgroup.com/security/anti-pry.html): Lock guards, bottom-of-door shields and reinforced strike plates that stop levering at the key and under the door.
+- [Vehicle Barriers & Hydraulic Ramp Barricades](https://alvardgroup.com/security/vehicle-barriers.html): Rising bollards, road blockers and hydraulic barricades for ramps and gates, rated by stopping power, with safe operation rules.
+- [Bunkers, Safe Rooms & Protective Shelters](https://alvardgroup.com/security/bunkers-shelters.html): Reinforced shelters and safe rooms for civil protection: structure, ventilation and filtration, power, water, communications and escape.
+- [Command & Control Room](https://alvardgroup.com/security/control-room.html): One screen, one picture: cameras, alarms, access, lighting and power in a single control room, local or remote.
+- [Security & On-demand Lighting](https://alvardgroup.com/security/security-lighting.html): Perimeter, approach and area lighting that switches on demand, on motion or on a schedule, designed for camera performance.
+- [Solar-Powered Security Power](https://alvardgroup.com/security/solar-security-power.html): A fortified roof-mounted solar and battery system that keeps cameras, sensors, lights and alarms running through outages.
+- [Own Your Engineering Consultancy](https://alvardgroup.com/outsourcing/own-engineering-consultancy.html): Your own engineering firm in Egypt: we register it, staff it with vetted engineers, house it and run the back office.
+- [Own Your Software Company](https://alvardgroup.com/outsourcing/own-software-company.html): A dedicated software house in Egypt that is 100% yours: developers, office, legal entity and operations.
+- [Dedicated Remote Teams](https://alvardgroup.com/outsourcing/dedicated-teams.html): Extend your company with a full-time team in Egypt that works only for you, without opening an entity.
+- [We Hire For You](https://alvardgroup.com/outsourcing/recruitment.html): End-to-end recruitment of engineers, developers and specialists, tested and vetted.
+- [HQ & Office Space](https://alvardgroup.com/outsourcing/hq-offices.html): A ready headquarters in New Cairo or Alexandria, fully furnished and connected.
+- [Company Setup & Licensing](https://alvardgroup.com/outsourcing/company-setup.html): Incorporation, commercial register, tax card and sector licences done for you.
+- [Taxes, Accounting & Legal](https://alvardgroup.com/outsourcing/tax-accounting-legal.html): Monthly accounting, tax filings, social insurance and legal compliance on autopilot.
+- [Payroll & HR Administration](https://alvardgroup.com/outsourcing/payroll-hr.html): We recruit, contract and administer your team in Egypt while you direct the work.
+- [Why Outsource to Egypt](https://alvardgroup.com/outsourcing/why-egypt.html): Large engineering talent pool, competitive costs, time zone close to Europe and the Gulf, Arabic and English.
+- [How It Works](https://alvardgroup.com/outsourcing/how-it-works.html): From first call to a running company in clear steps, with one point of contact.
+- [Green Hydrogen Generation](https://alvardgroup.com/energy/green-hydrogen.html): Electrolysis plants that turn renewable power and water into zero-carbon hydrogen.
+- [Solar–Hydrogen Integration](https://alvardgroup.com/energy/solar-hydrogen-integration.html): Solar PV coupled with electrolysers and storage for round-the-clock clean power.
+- [AI Energy Planning](https://alvardgroup.com/energy/ai-energy-planning.html): AI models that forecast demand, size assets and dispatch energy for the lowest cost.
+- [Supercritical CO₂ Power Plants](https://alvardgroup.com/energy/sco2-power.html): Compact, high-efficiency sCO₂ turbine cycles for solar thermal, waste heat, geothermal and fossil sources.
+- [Energy Consulting](https://alvardgroup.com/energy/energy-consulting.html): Independent advice for renewable, conventional and storage projects, from planning to bankability.
+- [Pumped Hydro Storage](https://alvardgroup.com/energy/pumped-hydro.html): Large-scale storage using water and elevation, suited to stationary, long-duration systems.
+- [Gravity (Weight) Storage](https://alvardgroup.com/energy/gravity-storage.html): Lifting and lowering heavy masses to store energy with no degradation and no rare materials.
+- [Hydrogen Energy Storage](https://alvardgroup.com/energy/hydrogen-storage.html): Seasonal and mobile storage with hydrogen: ideal for mobile, semi-mobile and stationary systems.
+- [Battery Energy Storage (BESS)](https://alvardgroup.com/energy/battery-storage.html): Grid, commercial and residential battery systems for peak shaving and backup.
+- [Custom Hybrid Storage Systems](https://alvardgroup.com/energy/hybrid-storage.html): Two or more storage technologies combined to cut downtime and maximise efficiency.
+- [Solar Power Plants](https://alvardgroup.com/energy/solar-pv.html): Utility, industrial and rooftop solar PV plants designed for maximum yield.
+- [Wind Energy](https://alvardgroup.com/energy/wind.html): Wind farm development from resource assessment to turbine layout and grid connection.
+- [Hydropower](https://alvardgroup.com/energy/hydropower.html): Run-of-river, small hydro and dam-based generation.
+- [Geothermal Energy](https://alvardgroup.com/energy/geothermal.html): Geothermal power and direct-use heat, including sCO₂ and binary cycles.
